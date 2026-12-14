@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6770"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="640" fill="#ffffff"/>
+
+  <text x="600" y="48" text-anchor="middle" font-size="28" font-weight="500" fill="#1f2a30">Distilling complexity: stylized facts as an explicit, auditable foundation</text>
+
+  <!-- Panel 1: implicit -->
+  <g>
+    <rect x="30" y="90" width="260" height="320" rx="14" fill="#f2f4f5" stroke="#c9d0d4"/>
+    <text x="160" y="124" text-anchor="middle" font-size="19" font-weight="600" fill="#1f2a30">1 · Implicit today</text>
+    <!-- cloud of hidden assumptions -->
+    <g fill="#9aa5ab" opacity="0.85">
+      <circle cx="95" cy="200" r="28"/><circle cx="140" cy="180" r="34"/><circle cx="190" cy="198" r="28"/><circle cx="225" cy="220" r="22"/>
+      <rect x="80" y="200" width="160" height="40" rx="18"/>
+    </g>
+    <text x="160" y="222" text-anchor="middle" font-size="30" fill="#fff" font-weight="700">? ? ?</text>
+    <text x="160" y="290" text-anchor="middle" font-size="15" fill="#3c474d">Regularities hidden in</text>
+    <text x="160" y="310" text-anchor="middle" font-size="15" fill="#3c474d">introductions, citations</text>
+    <text x="160" y="330" text-anchor="middle" font-size="15" fill="#3c474d">and modellers' heads</text>
+    <text x="160" y="375" text-anchor="middle" font-size="14" font-style="italic" fill="#6b777d">untested, hard to reuse</text>
+  </g>
+
+  <line x1="295" y1="250" x2="335" y2="250" stroke="#5b6770" stroke-width="3" marker-end="url(#ar)"/>
+  <text x="315" y="236" text-anchor="middle" font-size="13" fill="#5b6770">name</text>
+
+  <!-- Panel 2: explicit SFs -->
+  <g>
+    <rect x="340" y="90" width="260" height="320" rx="14" fill="#e8f3f7" stroke="#8cc3d6"/>
+    <text x="470" y="124" text-anchor="middle" font-size="19" font-weight="600" fill="#1f2a30">2 · Explicit stylized facts</text>
+    <g font-size="14" fill="#1f2a30">
+      <rect x="362" y="145" width="216" height="34" rx="6" fill="#fff" stroke="#8cc3d6"/>
+      <text x="374" y="167">SF1  Intake scales with size</text>
+      <rect x="362" y="187" width="216" height="34" rx="6" fill="#fff" stroke="#8cc3d6"/>
+      <text x="374" y="209">SF2  Growth slows near max</text>
+      <rect x="362" y="229" width="216" height="34" rx="6" fill="#fff" stroke="#8cc3d6"/>
+      <text x="374" y="251">SF3  Reserves buffer starvation</text>
+      <text x="470" y="284" text-anchor="middle" fill="#6b777d">⋯</text>
+    </g>
+    <g font-size="14" fill="#1b6f8c" font-weight="600">
+      <text x="380" y="322">⌕ searchable</text>
+      <text x="380" y="347">⇄ comparable</text>
+      <text x="380" y="372">✓ auditable</text>
+    </g>
+  </g>
+
+  <line x1="605" y1="250" x2="645" y2="250" stroke="#5b6770" stroke-width="3" marker-end="url(#ar)"/>
+
+  <!-- Panel 3: theory development (DEB) -->
+  <g>
+    <rect x="650" y="90" width="250" height="320" rx="14" fill="#eef6ec" stroke="#9ccb92"/>
+    <text x="775" y="124" text-anchor="middle" font-size="19" font-weight="600" fill="#1f2a30">3 · Theory moves</text>
+    <text x="775" y="146" text-anchor="middle" font-size="14" fill="#3c474d">(example: DEB theory)</text>
+    <g font-size="15" fill="#1f2a30">
+      <circle cx="685" cy="182" r="13" fill="#4f9a43"/><text x="685" y="187" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">+</text>
+      <text x="708" y="187"><tspan font-weight="600">Expansion</tspan></text>
+      <circle cx="685" cy="232" r="13" fill="#4f9a43"/><text x="685" y="237" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">~</text>
+      <text x="708" y="237"><tspan font-weight="600">Adjustment</tspan></text>
+      <circle cx="685" cy="282" r="13" fill="#4f9a43"/><text x="685" y="287" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">↻</text>
+      <text x="708" y="287"><tspan font-weight="600">Structural change</tspan></text>
+    </g>
+    <text x="775" y="335" text-anchor="middle" font-size="14" fill="#3c474d">Contradictions map the</text>
+    <text x="775" y="355" text-anchor="middle" font-size="14" fill="#3c474d">domain of applicability →</text>
+    <text x="775" y="375" text-anchor="middle" font-size="14" fill="#3c474d">accountable pluralism</text>
+  </g>
+
+  <line x1="905" y1="250" x2="935" y2="250" stroke="#5b6770" stroke-width="3" marker-end="url(#ar)"/>
+
+  <!-- Panel 4: AI-human audit -->
+  <g>
+    <rect x="940" y="90" width="230" height="320" rx="14" fill="#f7efe4" stroke="#d9b27a"/>
+    <text x="1055" y="124" text-anchor="middle" font-size="19" font-weight="600" fill="#1f2a30">4 · Audit support</text>
+    <!-- stack of papers -->
+    <g fill="#fff" stroke="#d9b27a">
+      <rect x="975" y="150" width="60" height="74" rx="3"/><rect x="983" y="144" width="60" height="74" rx="3"/><rect x="991" y="138" width="60" height="74" rx="3"/>
+    </g>
+    <g stroke="#d9b27a" stroke-width="2"><line x1="999" y1="155" x2="1041" y2="155"/><line x1="999" y1="167" x2="1041" y2="167"/><line x1="999" y1="179" x2="1031" y2="179"/></g>
+    <text x="1103" y="185" font-size="26">→</text>
+    <!-- bars -->
+    <g>
+      <rect x="1080" y="215" width="14" height="0" fill="#c27b1b"/>
+      <rect x="1130" y="150" width="12" height="60" fill="#c27b1b"/>
+      <rect x="1146" y="170" width="12" height="40" fill="#e0a85a"/>
+    </g>
+    <text x="1055" y="258" text-anchor="middle" font-size="14" fill="#3c474d">Millions of papers →</text>
+    <text x="1055" y="278" text-anchor="middle" font-size="14" fill="#3c474d">LLM + retrieval support</text>
+    <text x="1055" y="298" text-anchor="middle" font-size="14" fill="#3c474d">scores, traceable to sources</text>
+    <text x="1055" y="340" text-anchor="middle" font-size="14" font-weight="600" fill="#8a5410">AI searches,</text>
+    <text x="1055" y="360" text-anchor="middle" font-size="14" font-weight="600" fill="#8a5410">people judge</text>
+  </g>
+
+  <!-- Bottom band: catalogue -->
+  <rect x="30" y="440" width="1140" height="110" rx="14" fill="#1f2a30"/>
+  <text x="600" y="485" text-anchor="middle" font-size="22" font-weight="600" fill="#ffffff">Goal: a community-curated, AI-assisted catalogue of ecology's stylized facts</text>
+  <text x="600" y="520" text-anchor="middle" font-size="16" fill="#c9d4d9">Look up what your model rests on · how well it is supported · where it has been shown to fail</text>
+
+  <text x="600" y="600" text-anchor="middle" font-size="14" fill="#6b777d">Klanjšček, Hackenberger et al. (2027) Ecological Modelling 523, 111864 · doi:10.1016/j.ecolmodel.2026.111864</text>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" font-family="Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3c474d"/></marker>
+    <marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b07a2a"/></marker>
+  </defs>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <text x="600" y="44" text-anchor="middle" font-size="26" font-weight="500" fill="#1f2a30">Stylized facts in action: how DEB builds them into its structure</text>
+  <text x="600" y="72" text-anchor="middle" font-size="15" fill="#6b777d">Standard DEB model — each box or flow exists to reproduce an observed regularity</text>
+
+  <!-- central model -->
+  <g font-size="16" fill="#1f2a30">
+    <!-- food -->
+    <rect x="455" y="100" width="290" height="48" rx="24" fill="#eef6ec" stroke="#4f9a43" stroke-width="2"/>
+    <text x="600" y="130" text-anchor="middle" font-weight="600">Food</text>
+    <line x1="600" y1="148" x2="600" y2="188" stroke="#3c474d" stroke-width="2.5" marker-end="url(#a)"/>
+    <text x="612" y="174" font-size="14" fill="#3c474d">assimilation ∝ surface area</text>
+    <!-- reserve -->
+    <rect x="480" y="192" width="240" height="58" rx="8" fill="#e8f3f7" stroke="#1b6f8c" stroke-width="2"/>
+    <text x="600" y="227" text-anchor="middle" font-weight="600">Reserve</text>
+    <line x1="600" y1="250" x2="600" y2="290" stroke="#3c474d" stroke-width="2.5" marker-end="url(#a)"/>
+    <text x="612" y="276" font-size="14" fill="#3c474d">mobilisation</text>
+    <!-- kappa -->
+    <circle cx="600" cy="318" r="26" fill="#1f2a30"/>
+    <text x="600" y="325" text-anchor="middle" fill="#fff" font-size="22" font-weight="600">κ</text>
+    <line x1="578" y1="332" x2="470" y2="388" stroke="#3c474d" stroke-width="2.5" marker-end="url(#a)"/>
+    <line x1="622" y1="332" x2="730" y2="388" stroke="#3c474d" stroke-width="2.5" marker-end="url(#a)"/>
+    <text x="512" y="378" font-size="14" fill="#3c474d" text-anchor="end">κ</text>
+    <text x="676" y="378" font-size="14" fill="#3c474d">1 − κ</text>
+    <!-- soma branch -->
+    <rect x="345" y="392" width="200" height="48" rx="8" fill="#f2f4f5" stroke="#5b6770"/>
+    <text x="445" y="422" text-anchor="middle">Somatic maintenance</text>
+    <rect x="345" y="460" width="200" height="48" rx="8" fill="#f7efe4" stroke="#b07a2a" stroke-width="2"/>
+    <text x="445" y="490" text-anchor="middle" font-weight="600">Structure (growth)</text>
+    <line x1="445" y1="440" x2="445" y2="456" stroke="#3c474d" stroke-width="2" marker-end="url(#a)"/>
+    <!-- maturity branch -->
+    <rect x="655" y="392" width="200" height="48" rx="8" fill="#f2f4f5" stroke="#5b6770"/>
+    <text x="755" y="422" text-anchor="middle">Maturity maintenance</text>
+    <rect x="655" y="460" width="200" height="48" rx="8" fill="#f7efe4" stroke="#b07a2a" stroke-width="2"/>
+    <text x="755" y="483" text-anchor="middle" font-weight="600">Maturation →</text>
+    <text x="755" y="501" text-anchor="middle" font-weight="600">reproduction</text>
+    <line x1="755" y1="440" x2="755" y2="456" stroke="#3c474d" stroke-width="2" marker-end="url(#a)"/>
+  </g>
+
+  <!-- stylized fact callouts left -->
+  <g font-size="14" fill="#1f2a30">
+    <rect x="30" y="110" width="260" height="66" rx="10" fill="#fff" stroke="#c9d0d4"/>
+    <text x="44" y="136" font-weight="600" fill="#1b6f8c">SF · Feeding scales with size</text>
+    <text x="44" y="158">Intake rises with body surface</text>
+    <line x1="290" y1="150" x2="590" y2="170" stroke="#b07a2a" stroke-dasharray="5 4" stroke-width="1.5" marker-end="url(#d)"/>
+
+    <rect x="30" y="200" width="260" height="66" rx="10" fill="#fff" stroke="#c9d0d4"/>
+    <text x="44" y="226" font-weight="600" fill="#1b6f8c">SF · Survival without food</text>
+    <text x="44" y="248">Starving animals keep going</text>
+    <line x1="290" y1="228" x2="476" y2="222" stroke="#b07a2a" stroke-dasharray="5 4" stroke-width="1.5" marker-end="url(#d)"/>
+
+    <rect x="30" y="400" width="260" height="66" rx="10" fill="#fff" stroke="#c9d0d4"/>
+    <text x="44" y="426" font-weight="600" fill="#1b6f8c">SF · Maintenance ∝ volume</text>
+    <text x="44" y="448">Bigger body, bigger upkeep</text>
+    <line x1="290" y1="420" x2="341" y2="416" stroke="#b07a2a" stroke-dasharray="5 4" stroke-width="1.5" marker-end="url(#d)"/>
+
+    <rect x="30" y="486" width="260" height="66" rx="10" fill="#fff" stroke="#c9d0d4"/>
+    <text x="44" y="512" font-weight="600" fill="#1b6f8c">SF · Growth slows near max</text>
+    <text x="44" y="534">von Bertalanffy-type curves</text>
+    <line x1="290" y1="512" x2="341" y2="490" stroke="#b07a2a" stroke-dasharray="5 4" stroke-width="1.5" marker-end="url(#d)"/>
+  </g>
+
+  <!-- stylized fact callouts right -->
+  <g font-size="14" fill="#1f2a30">
+    <rect x="910" y="110" width="260" height="66" rx="10" fill="#fff" stroke="#c9d0d4"/>
+    <text x="924" y="136" font-weight="600" fill="#1b6f8c">SF · Food sets final size</text>
+    <text x="924" y="158">Well-fed animals grow bigger</text>
+    <line x1="910" y1="146" x2="748" y2="126" stroke="#b07a2a" stroke-dasharray="5 4" stroke-width="1.5" marker-end="url(#d)"/>
+
+    <rect x="910" y="200" width="260" height="66" rx="10" fill="#fff" stroke="#c9d0d4"/>
+    <text x="924" y="226" font-weight="600" fill="#1b6f8c">SF · Eggs live on reserve</text>
+    <text x="924" y="248">Embryos don't feed</text>
+    <line x1="910" y1="230" x2="724" y2="222" stroke="#b07a2a" stroke-dasharray="5 4" stroke-width="1.5" marker-end="url(#d)"/>
+
+    <rect x="910" y="400" width="260" height="66" rx="10" fill="#fff" stroke="#c9d0d4"/>
+    <text x="924" y="426" font-weight="600" fill="#1b6f8c">SF · Growth continues</text>
+    <text x="924" y="448">after puberty (for many)</text>
+    <line x1="910" y1="420" x2="636" y2="330" stroke="#b07a2a" stroke-dasharray="5 4" stroke-width="1.5" marker-end="url(#d)"/>
+
+    <rect x="910" y="486" width="260" height="66" rx="10" fill="#fff" stroke="#c9d0d4"/>
+    <text x="924" y="512" font-weight="600" fill="#1b6f8c">SF · Reproduction rises</text>
+    <text x="924" y="534">with size and food</text>
+    <line x1="910" y1="510" x2="859" y2="490" stroke="#b07a2a" stroke-dasharray="5 4" stroke-width="1.5" marker-end="url(#d)"/>
+  </g>
+
+  <!-- bottom: applications -->
+  <rect x="30" y="580" width="1140" height="110" rx="14" fill="#1f2a30"/>
+  <text x="600" y="614" text-anchor="middle" font-size="18" font-weight="600" fill="#fff">Where this gets applied</text>
+  <g font-size="15" fill="#c9d4d9" text-anchor="middle">
+    <text x="172" y="648">Aquaculture</text><text x="172" y="670" font-size="13">growth &amp; feeding</text>
+    <text x="400" y="648">Ecotoxicology</text><text x="400" y="670" font-size="13">effects of toxicants</text>
+    <text x="628" y="648">Climate &amp; hypoxia</text><text x="628" y="670" font-size="13">temperature, low oxygen</text>
+    <text x="856" y="648">Conservation</text><text x="856" y="670" font-size="13">populations from individuals</text>
+    <text x="1060" y="648">Phytoplankton</text><text x="1060" y="670" font-size="13">N:C, chlorophyll</text>
+  </g>
+</svg>
